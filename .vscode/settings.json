@@ -1,0 +1,26 @@
+{
+  "workbench.editor.customLabels.patterns": {
+    "**/app/**/page.tsx": "${dirname}-Page"
+  },
+  "workbench.colorTheme": "Default Dark+",
+  "workbench.colorCustomizations": {
+    "activityBar.activeBackground": "#2e7d32",          // Dark green
+    "activityBar.background": "#66bb6a",                // Medium green
+    "activityBar.foreground": "#ffffff",                // White text
+    "activityBar.inactiveForeground": "#ffffff99",      // Semi-transparent white
+    "activityBarBadge.background": "#388e3c",           // Badge green
+    "activityBarBadge.foreground": "#ffffff",           // White text
+    "commandCenter.border": "#388e3c99",                // Semi-transparent green border
+    "sash.hoverBorder": "#81c784",                      // Light green hover
+    "statusBar.background": "#43a047",                  // Green status bar
+    "statusBar.foreground": "#ffffff",                  // White text
+    "statusBarItem.hoverBackground": "#66bb6a",         // Lighter green on hover
+    "statusBarItem.remoteBackground": "#388e3c",        // Darker green
+    "statusBarItem.remoteForeground": "#ffffff",        // White text
+    "titleBar.activeBackground": "#2e7d32",             // Dark green
+    "titleBar.activeForeground": "#ffffff",             // White text
+    "titleBar.inactiveBackground": "#2e7d3299",         // Semi-transparent dark green
+    "titleBar.inactiveForeground": "#ffffff99"          // Semi-transparent white
+  },
+  "editor.formatOnSave": true
+}
